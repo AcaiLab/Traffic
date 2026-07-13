@@ -1,0 +1,11 @@
+joblib>=1.4
+librosa>=0.10
+numpy>=1.26
+pandas>=2.2
+requests>=2.32
+scikit-learn>=1.5
+soundfile>=0.12
+torch>=2.2
+tqdm>=4.66
+transformers>=4.45
+sentencepiece>=0.2
