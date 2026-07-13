@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 DEFAULT_DATA_DIR = Path("data/idmt/extracted/IDMT_Traffic/IDMT_Traffic")
-DEFAULT_OUT_PATH = Path("data/idmt/metadata/idmt_index.csv")
+DEFAULT_OUT_PATH = Path("data/idmt/metadata/idmt_catalog.csv")
 VEHICLE_CODES = {
     "B": "bus",
     "C": "car",

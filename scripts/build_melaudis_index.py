@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 DEFAULT_DATA_DIR = Path("data/extracted")
-DEFAULT_OUT_PATH = Path("data/metadata/melaudis_index.csv")
+DEFAULT_OUT_PATH = Path("data/metadata/melaudis_catalog.csv")
 AUDIO_EXTENSIONS = {".wav", ".wave", ".flac", ".mp3", ".m4a", ".aac"}
 STATUS_TOKENS = {"FF", "TJN", "TJF", "BG"}
 VEHICLE_TOKENS = ("Bic", "MC", "Car", "Bus", "Truck", "Tram")
