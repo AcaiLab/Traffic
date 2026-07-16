@@ -1,4 +1,4 @@
-﻿# Python cache files
+# Python cache files
 __pycache__/
 *.py[cod]
 *$py.class
@@ -48,5 +48,7 @@ data/metadata/figshare_article_*.json
 # IDMT generated data
 data/idmt/downloads/
 data/idmt/extracted/
-data/idmt/metadata/idmt_index.csv
 data/idmt/metadata/zenodo_record_*.json
+*.part
+data/idmt/raw/
+data/idmt/metadata/*.csv

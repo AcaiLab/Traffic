@@ -13,7 +13,7 @@ import soundfile as sf
 
 
 DEFAULT_INPUT_PATH = Path(
-    "data/idmt/metadata/idmt_index.csv"
+    "data/idmt/metadata/idmt_catalog.csv"
 )
 
 DEFAULT_OUTPUT_CSV = Path(

@@ -25,7 +25,7 @@ class Configuration:
     positive_weighting: str = "sqrt"
 
 
-MEETING_CONFIGS = (
+BASELINE_CONFIGS = (
     Configuration(
         "traffic3_cnn_weighted_ce",
         "traffic_status_3",
@@ -46,7 +46,7 @@ MEETING_CONFIGS = (
     ),
 )
 
-CORE_CONFIGS = MEETING_CONFIGS + (
+CORE_CONFIGS = BASELINE_CONFIGS + (
     Configuration(
         "traffic3_crnn_weighted_ce",
         "traffic_status_3",
@@ -112,13 +112,13 @@ def run(command: list[str]) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(
         description=(
-            "Run a comprehensive, resumable MELAUDIS traffic-status and "
+            "Run resumable MELAUDIS traffic-status and "
             "vehicle-type classification benchmark."
         )
     )
     parser.add_argument("--metadata", type=Path, default=DEFAULT_METADATA)
     parser.add_argument("--output-root", type=Path, default=DEFAULT_OUTPUT_ROOT)
-    parser.add_argument("--profile", choices=("smoke", "meeting", "core", "full"), default="core")
+    parser.add_argument("--profile", choices=("smoke", "baseline", "core", "full"), default="core")
     parser.add_argument("--seeds", type=int, nargs="+", default=None)
     parser.add_argument("--num-workers", type=int, default=0)
     parser.add_argument("--force", action="store_true")
@@ -155,11 +155,11 @@ def main() -> int:
             print(f"  {task_name}: missing training classes {missing}")
 
     if args.profile == "smoke":
-        configs = MEETING_CONFIGS
+        configs = BASELINE_CONFIGS
         seeds = [42]
         smoke = True
-    elif args.profile == "meeting":
-        configs = MEETING_CONFIGS
+    elif args.profile == "baseline":
+        configs = BASELINE_CONFIGS
         seeds = args.seeds or [42]
         smoke = False
     elif args.profile == "core":

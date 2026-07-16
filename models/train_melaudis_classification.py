@@ -313,7 +313,7 @@ def build_loss(
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Train a defensible MELAUDIS traffic-status or vehicle-type classifier."
+        description="Train a MELAUDIS traffic-status or vehicle-type classifier."
     )
     parser.add_argument("--metadata", type=Path, default=DEFAULT_METADATA)
     parser.add_argument("--data-root", type=Path, default=DEFAULT_DATA_ROOT)

@@ -22,7 +22,7 @@ from train_melaudis_binary_cnn import (
 )
 
 
-DEFAULT_METADATA_PATH = Path("data/idmt/metadata/idmt_index.csv")
+DEFAULT_METADATA_PATH = Path("data/idmt/metadata/idmt_catalog.csv")
 DEFAULT_CHECKPOINT_PATH = Path(
     "artifacts/models/melaudis_binary_cnn/best_state_dict.pt"
 )

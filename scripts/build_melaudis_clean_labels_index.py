@@ -9,7 +9,7 @@ from pathlib import Path
 
 # Support both:
 #   python scripts/build_melaudis_clean_labels_index.py
-#   python -m data.build_melaudis_clean_labels_index
+#   python -m scripts.build_melaudis_clean_labels_index
 if __package__:
     from .melaudis_labels import (
         parse_melaudis_labels,
