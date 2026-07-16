@@ -23,7 +23,7 @@ def find_extractor() -> str:
 
 
 def command_for(extractor: str, archive: Path, destination: Path) -> list[str]:
-    name = Path(extractor).name
+    name = Path(extractor).stem.lower()
     if name == "unar":
         return [extractor, "-f", "-o", str(destination), str(archive)]
     if name == "unrar":

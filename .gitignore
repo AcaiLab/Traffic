@@ -1,4 +1,52 @@
+﻿# Python cache files
 __pycache__/
 *.py[cod]
-.DS_Store
+*$py.class
 
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project data and generated outputs
+data/downloads/
+data/extracted/
+data/metadata/*.csv
+artifacts/
+checkpoints/
+
+# Audio archives and datasets
+*.rar
+*.zip
+*.7z
+*.tar
+*.tar.gz
+data/raw/
+data/metadata/figshare_article_*.json
+
+# IDMT generated data
+data/idmt/downloads/
+data/idmt/extracted/
+data/idmt/metadata/idmt_index.csv
+data/idmt/metadata/zenodo_record_*.json
