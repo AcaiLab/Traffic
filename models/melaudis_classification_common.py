@@ -55,13 +55,13 @@ TASK_SPECS: dict[str, TaskSpec] = {
             "moving vehicle, or idling/slow traffic."
         ),
     ),
-    "traffic_status_5": TaskSpec(
-        name="traffic_status_5",
+    "traffic_status_4": TaskSpec(
+        name="traffic_status_4",
         kind="multiclass",
-        classes=("BG", "FF", "TJN", "TJF", "Idling"),
+        classes=("BG", "FF", "TJN", "TJF"),
         description=(
             "Fine-grained filename-label traffic status: background, free flow, "
-            "near-side jam, far-side jam, or idling."
+            "near-side jam, or far-side jam."
         ),
     ),
     "vehicle_type_paper_6": TaskSpec(
@@ -126,7 +126,7 @@ def derive_multiclass_label(row: dict[str, str], task_name: str) -> str | None:
         label = row.get("traffic_state", "").strip()
         return label if label in TASK_SPECS[task_name].classes else None
 
-    if task_name == "traffic_status_5":
+    if task_name == "traffic_status_4":
         label = row.get("traffic_status", "").strip()
         return label if label in TASK_SPECS[task_name].classes else None
 

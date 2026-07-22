@@ -60,14 +60,14 @@ CORE_CONFIGS = BASELINE_CONFIGS + (
         "focal",
     ),
     Configuration(
-        "traffic5_cnn_weighted_ce",
-        "traffic_status_5",
+        "traffic4_cnn_weighted_ce",
+        "traffic_status_4",
         "cnn",
         "cross_entropy",
     ),
     Configuration(
-        "traffic5_crnn_weighted_ce",
-        "traffic_status_5",
+        "traffic4_crnn_weighted_ce",
+        "traffic_status_4",
         "crnn",
         "cross_entropy",
     ),
