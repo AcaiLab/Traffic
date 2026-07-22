@@ -37,7 +37,7 @@ def base_row() -> dict[str, str]:
 def test_task_label_derivation() -> None:
     row = base_row()
     assert derive_multiclass_label(row, "traffic_status_3") == "Moving"
-    assert derive_multiclass_label(row, "traffic_status_5") == "FF"
+    assert derive_multiclass_label(row, "traffic_status_4") == "FF"
     assert derive_multiclass_label(row, "vehicle_type_paper_6") == "Car"
     assert derive_multiclass_label(row, "vehicle_type_single_6") == "Car"
 
@@ -94,7 +94,7 @@ def test_model_forward_shapes() -> None:
 def test_task_specs_are_complete() -> None:
     assert set(TASK_SPECS) == {
         "traffic_status_3",
-        "traffic_status_5",
+        "traffic_status_4",
         "vehicle_type_paper_6",
         "vehicle_type_single_6",
         "vehicle_type_multilabel_6",
