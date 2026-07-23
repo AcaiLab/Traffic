@@ -255,7 +255,7 @@ def candidate_models(
         return [
             (
                 f"alpha_{alpha:g}",
-                scaled_model(Ridge(alpha=alpha)),
+                scaled_model(Ridge(alpha=alpha, solver="lsqr", tol=1e-8)),
             )
             for alpha in (0.01, 0.1, 1.0, 10.0, 100.0)
         ]
